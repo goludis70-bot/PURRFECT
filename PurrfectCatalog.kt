@@ -28,6 +28,18 @@ object PurrfectCatalog {
             name = "Mocha Cozy",
             roleLabel = "Paw Trail Edition",
             drawableRes = R.drawable.wp_mocha_paws
+        ),
+        CatWallpaper(
+            id = "cloud_kitten",
+            name = "Cloud Kitten",
+            roleLabel = "Photo Wallpaper",
+            drawableRes = R.drawable.cat_photo_cloud_kitten
+        ),
+        CatWallpaper(
+            id = "kitten_trio",
+            name = "Kitten Trio",
+            roleLabel = "Photo Wallpaper",
+            drawableRes = R.drawable.cat_photo_kitten_trio
         )
     )
 
@@ -49,7 +61,7 @@ object PurrfectCatalog {
         SetupStep(
             number = 1,
             title = "Apply Custom Icon Pack",
-            description = "Choose a supported launcher (Nova, Lawnchair, Smart) and select PURRFECT under Icon Style.",
+            description = "Choose Nova, Lawnchair, or Smart Launcher and select PURRFECT under Icon Style. Supported apps will use the cat design.",
             actionLabel = "Launchers",
             actionType = SetupActionType.HOME_SETTINGS
         ),

@@ -5,13 +5,14 @@
     android:orientation="vertical"
     android:gravity="center"
     android:background="@drawable/bg_card_cream"
-    android:padding="10dp"
-    android:layout_margin="4dp">
+    android:foreground="?attr/selectableItemBackground"
+    android:padding="12dp"
+    android:layout_margin="5dp">
 
     <ImageView
         android:id="@+id/ivCatIcon"
-        android:layout_width="54dp"
-        android:layout_height="54dp"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
         android:contentDescription="@null" />
 
     <TextView
@@ -19,7 +20,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:textColor="@color/purr_cocoa"
-        android:textSize="11sp"
+        android:textSize="12sp"
         android:maxLines="1"
         android:ellipsize="end"
         android:layout_marginTop="6dp" />

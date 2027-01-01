@@ -30,7 +30,7 @@ jobs:
         run: |
           set -e
           M=app/src/main
-          mkdir -p "$M/res/layout" "$M/res/drawable" "$M/res/anim" "$M/res/xml" "$M/res/values" "$M/res/mipmap-anydpi-v26"
+          mkdir -p "$M/assets" "$M/res/layout" "$M/res/drawable" "$M/res/anim" "$M/res/xml" "$M/res/values" "$M/res/mipmap" "$M/res/mipmap-anydpi-v26"
           mkdir -p "$M/java/com/purrfect/theme/ui" "$M/java/com/purrfect/theme/widget" "$M/java/com/purrfect/theme/data" "$M/java/com/purrfect/theme/utils"
           cp AndroidManifest.xml "$M/AndroidManifest.xml"
           cp PurrfectApplication.kt "$M/java/com/purrfect/theme/"
@@ -40,10 +40,13 @@ jobs:
           cp LauncherGuideHelper.kt ThemePreferencesManager.kt WallpaperHelper.kt "$M/java/com/purrfect/theme/utils/"
           cp activity_main.xml activity_welcome.xml dialog_apply_theme.xml dialog_icon_preview.xml item_icon_pack.xml item_setup_step.xml item_wallpaper.xml widget_cat_clock.xml widget_cat_folder.xml widget_cat_paw_deco.xml "$M/res/layout/"
           cp cat_bounce.xml fade_slide_up.xml paw_twinkle.xml "$M/res/anim/"
-          cp appfilter.xml drawable.xml widget_cat_clock_info.xml widget_cat_folder_info.xml widget_cat_paw_deco_info.xml "$M/res/xml/"
+          cp appfilter.xml drawable.xml "$M/assets/"
+          cp widget_cat_clock_info.xml widget_cat_folder_info.xml widget_cat_paw_deco_info.xml "$M/res/xml/"
           cp colors.xml strings.xml themes.xml "$M/res/values/"
-          cp bg_*.xml ic_cat_mascot_welcome.xml ic_launcher_background.xml ic_launcher_foreground.xml ic_paw_print.xml icon_*.xml wp_*.xml "$M/res/drawable/"
+          cp bg_*.xml ic_cat_mascot_welcome.xml ic_launcher_background.xml ic_launcher_foreground.xml ic_paw_print.xml icon_*.xml wp_*.xml cat_photo_*.jpg "$M/res/drawable/"
           cp ic_launcher.xml ic_launcher_round.xml "$M/res/mipmap-anydpi-v26/"
+          cp ic_launcher_legacy.xml "$M/res/mipmap/ic_launcher.xml"
+          cp ic_launcher_legacy.xml "$M/res/mipmap/ic_launcher_round.xml"
           echo "Arranged files:"
           find "$M" -type f | sort
 

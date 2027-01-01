@@ -38,10 +38,12 @@ object WallpaperHelper {
 
         return try {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
-                var flags = 0
-                if (applyHome) flags = flags or WallpaperManager.FLAG_SYSTEM
-                if (applyLock) flags = flags or WallpaperManager.FLAG_LOCK
-                wallpaperManager.setBitmap(bitmap, null, true, flags)
+                if (applyHome) {
+                    wallpaperManager.setBitmap(bitmap, null, true, WallpaperManager.FLAG_SYSTEM)
+                }
+                if (applyLock) {
+                    wallpaperManager.setBitmap(bitmap, null, true, WallpaperManager.FLAG_LOCK)
+                }
             } else {
                 wallpaperManager.setBitmap(bitmap)
             }

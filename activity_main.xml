@@ -211,7 +211,7 @@
                 android:orientation="horizontal"
                 android:layout_marginTop="14dp">
 
-                <Button
+                <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnApplyTheme"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
@@ -221,9 +221,10 @@
                     android:textColor="@color/purr_white"
                     android:textAllCaps="false"
                     android:textStyle="bold"
-                    android:background="@drawable/bg_button_primary" />
+                    app:backgroundTint="@color/purr_brown"
+                    app:cornerRadius="24dp" />
 
-                <Button
+                <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnRestoreOriginal"
                     android:layout_width="0dp"
                     android:layout_height="48dp"
@@ -233,7 +234,10 @@
                     android:textColor="@color/purr_brown"
                     android:textAllCaps="false"
                     android:textStyle="bold"
-                    android:background="@drawable/bg_button_secondary" />
+                    app:backgroundTint="@color/purr_white"
+                    app:cornerRadius="24dp"
+                    app:strokeColor="@color/purr_rose"
+                    app:strokeWidth="1dp" />
             </LinearLayout>
         </LinearLayout>
 
@@ -268,7 +272,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Tap any icon to preview its kawaii cat design and package mapping."
+            android:text="@string/icon_pack_note"
             android:textColor="@color/purr_cocoa_muted"
             android:textSize="12sp"
             android:layout_marginTop="2dp" />

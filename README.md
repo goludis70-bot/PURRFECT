@@ -10,15 +10,16 @@
    - Interactive home-screen & lock-screen preview mockup.
    - **Apply Theme** dialog for Home Wallpaper, Lock Wallpaper, or Both (`WallpaperManager`).
    - **Restore Original** flow using `WallpaperManager.clear(...)` plus clear guidance for reverting widgets/icons.
-3. **4 Matching Cat Vector Wallpapers**
+3. **4 Matching Cat Vector Wallpapers + 2 Photo Wallpapers**
    - **Cream Dream** (minimalist kittens, soft cream gradient, paw trail)
    - **Pastel Blush** (pastel pink gradient, whiskers & heart paws)
    - **Mocha Cozy** (warm soft brown & cream café cat vibe)
    - **Milk Cloud** (clean serene white/blush lock screen design)
+   - **Cloud Kitten** and **Kitten Trio** (bundled Unsplash photos, available offline)
 4. **Custom Cat Icon Pack (11 Popular Apps)**
    - Consistent rounded-squircle kawaii cat-ear icon design for:
      Phone, Messages, Camera, Gallery, Settings, Chrome, YouTube, Instagram, WhatsApp, Spotify, and Play Store.
-   - Includes `appfilter.xml` and `drawable.xml` metadata compatible with Nova Launcher, Lawnchair, Action Launcher, Apex, ADW, and Smart Launcher.
+   - Includes `appfilter.xml` and `drawable.xml` in the APK assets for Nova Launcher, Lawnchair, Action Launcher, Apex, ADW, and Smart Launcher. Icon changes depend on launcher and app support.
 5. **3 Native Home-Screen Widgets (`AppWidgetProvider`)**
    - **Purrfect Cat Clock & Date** (native `TextClock`, zero battery drain)
    - **Paw-Print Greeting Deco** (cozy decorative card with paw prints)
@@ -66,3 +67,10 @@ See [`GITHUB_BUILD_GUIDE.md`](GITHUB_BUILD_GUIDE.md) for the exact steps. The wo
    - On stock Samsung One UI, use **Theme Park** (Good Lock) to apply icons from PURRFECT.
 7. **Lock Screen Settings**: Inside PURRFECT, use the **Setup Guide** cards to jump directly to Android's Display and Lock Screen settings to match your lock-screen clock font and color to the pastel theme.
 8. **Restore Original Appearance**: Tap **Restore** at any time to clear the PURRFECT wallpapers back to system defaults, then remove widgets or switch your launcher icon pack back.
+
+## Photo Credits
+
+The bundled photo wallpapers are free to use under the Unsplash License:
+
+- **Cloud Kitten**: [White kitten by hang niu](https://unsplash.com/photos/white-kitten-Tn8DLxwuDMA).
+- **Kitten Trio**: [Three assorted-color kittens by The Lucky Neko](https://unsplash.com/photos/three-assorted-color-kittens-rplhB9mYF48).
