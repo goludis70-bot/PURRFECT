@@ -190,10 +190,7 @@ class MainActivity : AppCompatActivity() {
         dialogBinding.ivDialogIcon.setImageResource(icon.drawableRes)
         dialogBinding.tvDialogIconName.text = icon.appName
         dialogBinding.tvDialogIconPackage.text =
-            "Mapped component:
-${icon.packageHint}
-
-Apply via a compatible launcher's Icon Pack settings."
+            "Mapped component:\n${icon.packageHint}\n\nApply via a compatible launcher's Icon Pack settings."
 
         MaterialAlertDialogBuilder(this)
             .setView(dialogBinding.root)
@@ -210,12 +207,9 @@ Apply via a compatible launcher's Icon Pack settings."
                 MaterialAlertDialogBuilder(this)
                     .setTitle("Add PURRFECT Widgets")
                     .setMessage(
-                        "1. Return to your Android Home Screen.
-" +
-                            "2. Long-press any empty space.
-" +
-                            "3. Tap Widgets → scroll to PURRFECT.
-" +
+                        "1. Return to your Android Home Screen.\n" +
+                            "2. Long-press any empty space.\n" +
+                            "3. Tap Widgets → scroll to PURRFECT.\n" +
                             "4. Drag the Cat Clock, Paw Deco, or Folder Card onto your screen."
                     )
                     .setPositiveButton("Got it", null)

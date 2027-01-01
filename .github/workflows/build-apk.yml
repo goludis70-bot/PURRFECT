@@ -3,6 +3,7 @@ name: Build PURRFECT APK
 on:
   push:
     branches: [ main, master ]
+  pull_request:
   workflow_dispatch:
 
 jobs:
@@ -55,7 +56,7 @@ jobs:
         run: gradle assembleDebug --stacktrace
 
       - name: Upload debug APK artifact
-        if: always()
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: PURRFECT-debug-apk
