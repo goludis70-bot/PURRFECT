@@ -15,4 +15,7 @@
     <item drawable="icon_whatsapp" />
     <item drawable="icon_spotify" />
     <item drawable="icon_play_store" />
+
+    <category title="PURRFECT Cat Covers" />
+    <item drawable="ic_cat_mascot_welcome" />
 </resources>

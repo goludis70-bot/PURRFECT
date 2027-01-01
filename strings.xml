@@ -8,8 +8,12 @@
     <string name="restore_original">Restore Original</string>
     <string name="preview_home">Home Screen</string>
     <string name="preview_lock">Lock Screen</string>
-    <string name="section_wallpapers">Matching Wallpapers</string>
-    <string name="section_icons">Custom Cat Icon Pack (11 Apps)</string>
+    <string name="section_photo_wallpapers">Funny Cat Photos (60)</string>
+    <string name="photo_wallpaper_note">Tap a cat photo to apply it to Home, Lock, or both. All 60 photos are bundled for offline use; creator and license credits are included with the project.</string>
+    <string name="section_wallpapers">Illustrated Cat Wallpapers</string>
+    <string name="section_icons">PURRFECT Cat Launcher &amp; Icons</string>
+    <string name="use_cat_launcher">Use Cat Launcher</string>
+    <string name="icon_pack_note">Choose PURRFECT Cats as your default home app to show cat icons for installed apps. The icon pack also works with compatible launchers.</string>
     <string name="section_widgets">Cat Widgets &amp; Folders</string>
     <string name="section_setup">Supported Android Setup Guide</string>
     <string name="permission_note">PURRFECT only requests the Wallpaper permission to apply your chosen cat designs. No storage, contacts, or internet access is used.</string>
@@ -22,4 +26,13 @@
     <string name="wallpaper_applied_toast">PURRFECT wallpaper applied!</string>
     <string name="wallpaper_error_toast">Could not apply wallpaper on this device.</string>
     <string name="restore_success_toast">Wallpapers reset to system default.</string>
+    <string name="cat_launcher_label">PURRFECT Cats</string>
+    <string name="cat_launcher_title">PURRFECT Cats</string>
+    <string name="cat_launcher_subtitle">Your apps, with a little kitty flair</string>
+    <string name="cat_launcher_open_theme_studio">Open PURRFECT Theme Studio</string>
+    <string name="cat_launcher_all_apps">All apps</string>
+    <string name="cat_launcher_search_hint">Search apps</string>
+    <string name="cat_launcher_app_count">%1$d apps with kitty icons</string>
+    <string name="cat_launcher_empty">No apps found</string>
+    <string name="cat_launcher_open_error">Could not open this app.</string>
 </resources>

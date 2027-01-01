@@ -1,54 +1,59 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:orientation="horizontal"
-    android:gravity="center_vertical"
+    android:orientation="vertical"
     android:background="@drawable/bg_card_cream"
-    android:padding="14dp"
+    android:padding="16dp"
     android:layout_marginBottom="10dp">
 
-    <TextView
-        android:id="@+id/tvStepNumber"
-        android:layout_width="30dp"
-        android:layout_height="30dp"
-        android:gravity="center"
-        android:background="@drawable/bg_card_pink"
-        android:textColor="@color/purr_cocoa"
-        android:textSize="13sp"
-        android:textStyle="bold" />
-
     <LinearLayout
-        android:layout_width="0dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_weight="1"
-        android:orientation="vertical"
-        android:layout_marginHorizontal="12dp">
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
 
         <TextView
-            android:id="@+id/tvStepTitle"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:id="@+id/tvStepNumber"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:gravity="center"
+            android:background="@drawable/bg_card_pink"
             android:textColor="@color/purr_cocoa"
-            android:textSize="14sp"
+            android:textSize="13sp"
             android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/tvStepDesc"
-            android:layout_width="wrap_content"
+            android:id="@+id/tvStepTitle"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:textColor="@color/purr_cocoa_muted"
-            android:textSize="12sp"
-            android:layout_marginTop="2dp" />
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:textColor="@color/purr_cocoa"
+            android:textSize="15sp"
+            android:textStyle="bold" />
     </LinearLayout>
 
-    <Button
+    <TextView
+        android:id="@+id/tvStepDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/purr_cocoa_muted"
+        android:textSize="13sp"
+        android:lineSpacingMultiplier="1.25" />
+
+    <com.google.android.material.button.MaterialButton
         android:id="@+id/btnStepAction"
         android:layout_width="wrap_content"
-        android:layout_height="36dp"
-        android:minWidth="68dp"
-        android:textSize="11sp"
+        android:layout_height="40dp"
+        android:layout_gravity="end"
+        android:layout_marginTop="12dp"
+        android:minWidth="88dp"
+        android:textSize="12sp"
         android:textAllCaps="false"
         android:textColor="@color/purr_white"
-        android:background="@drawable/bg_button_primary" />
+        app:backgroundTint="@color/purr_brown"
+        app:cornerRadius="20dp" />
 </LinearLayout>

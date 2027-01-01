@@ -1,68 +1,64 @@
-# PURRFECT 🐾 — Cat-Themed Android Customization App
+# PURRFECT 🐾 — Cat Launcher & Android Customization
 
-**PURRFECT** is a complete, legitimate Android customization app & icon pack designed with a warm, polished kawaii cat aesthetic (cream `#FFF8F0`, pastel pink `#F7C6D0`, soft brown `#8D6756`, and milk white `#FFFFFF`).
+**PURRFECT** is an Android customization app and icon pack with a warm kawaii cat aesthetic: cream `#FFF8F0`, pastel pink `#F7C6D0`, soft brown `#8D6756`, and milk white `#FFFFFF`.
 
 ## What's Included
 
 1. **Animated Welcome Screen (`WelcomeActivity`)**
    - Gentle cat mascot bounce, twinkling paw prints, and soft entrance animations.
 2. **Theme Preview & Apply Hub (`MainActivity`)**
-   - Interactive home-screen & lock-screen preview mockup.
-   - **Apply Theme** dialog for Home Wallpaper, Lock Wallpaper, or Both (`WallpaperManager`).
-   - **Restore Original** flow using `WallpaperManager.clear(...)` plus clear guidance for reverting widgets/icons.
-3. **4 Matching Cat Vector Wallpapers**
-   - **Cream Dream** (minimalist kittens, soft cream gradient, paw trail)
-   - **Pastel Blush** (pastel pink gradient, whiskers & heart paws)
-   - **Mocha Cozy** (warm soft brown & cream café cat vibe)
-   - **Milk Cloud** (clean serene white/blush lock screen design)
-4. **Custom Cat Icon Pack (11 Popular Apps)**
-   - Consistent rounded-squircle kawaii cat-ear icon design for:
-     Phone, Messages, Camera, Gallery, Settings, Chrome, YouTube, Instagram, WhatsApp, Spotify, and Play Store.
-   - Includes `appfilter.xml` and `drawable.xml` metadata compatible with Nova Launcher, Lawnchair, Action Launcher, Apex, ADW, and Smart Launcher.
-5. **3 Native Home-Screen Widgets (`AppWidgetProvider`)**
-   - **Purrfect Cat Clock & Date** (native `TextClock`, zero battery drain)
-   - **Paw-Print Greeting Deco** (cozy decorative card with paw prints)
-   - **Matching Cat-Ear Folder Card** (aesthetic folder-style widget accent)
-6. **Minimal Permissions & Honest Android Compliance**
-   - Requests **only** `android.permission.SET_WALLPAPER`.
-   - Zero internet, storage, contacts, or accessibility permissions.
-   - Does not claim to override system elements that Android restricts (such as forcing system icons on stock Pixel/OneUI launchers without a supported launcher or theme engine).
+   - Interactive Home Screen and Lock Screen previews.
+   - Apply wallpapers to Home, Lock, or both with `WallpaperManager`.
+   - Restore original wallpapers and follow guided setup steps.
+3. **PURRFECT Cats Home Launcher (`CatLauncherActivity`)**
+   - Registered with Android's `HOME`, `DEFAULT`, and `LAUNCHER` categories.
+   - Live clock and date, app search, a 4-column app grid, real app icons, and cat-themed cards.
+   - Refreshes installed apps when returning to the launcher and includes a Theme Studio shortcut.
+4. **4 Illustrated Wallpapers + 60 Cat Photo Wallpapers**
+   - Illustrated: Cream Dream, Pastel Blush, Mocha Cozy, and Milk Cloud.
+   - Photos: 4 Unsplash images and 56 funny cat photos retrieved through Openverse.
+   - Photos are bundled for offline use and can be applied to Home, Lock, or both.
+   - Full creator and license attribution is in [`CAT_PHOTO_CREDITS.md`](CAT_PHOTO_CREDITS.md).
+5. **Custom Cat Icon Pack (Common Apps)**
+   - Consistent rounded-squircle kawaii cat-ear icons for popular apps.
+   - Includes `appfilter.xml` and `drawable.xml` metadata for compatible launchers.
+   - Icon changes depend on launcher and app support.
+6. **3 Native Home-Screen Widgets (`AppWidgetProvider`)**
+   - Cat Clock & Date, Paw-Print Greeting Deco, and Matching Cat-Ear Folder Card.
+7. **Minimal Permissions**
+   - Requests only `android.permission.SET_WALLPAPER`.
+   - No storage, contacts, accessibility, or internet permission is requested.
 
 ---
 
 ## How to Build the APK
 
-Because this project is delivered as complete Android Studio source code, you can compile the real installable `.apk` using any of these two methods:
+### Option A: Android Studio
+1. Install Android Studio with JDK 17 and Android SDK 34.
+2. Arrange the flat repository sources into `app/src/main` using the **Arrange sources into app module** step in [`.github/workflows/build-apk.yml`](.github/workflows/build-apk.yml).
+3. Open the project, wait for Gradle Sync, and choose **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
 
-### Option A: Android Studio (Recommended)
-1. Install **Android Studio Ladybug / Koala** (includes JDK 17 & Android SDK 34).
-2. Extract `PURRFECT_Android_Project.zip` and choose **Open** → select the `PURRFECT` folder.
-3. Wait for Gradle Sync to finish.
-4. Click **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
-5. Your APK will be created at:
-   `app/build/outputs/apk/debug/app-debug.apk`
-
-### Option B: Command Line (with Android SDK + Gradle 8.7)
+### Option B: Command Line
+With Android SDK and Gradle 8.7 installed, run the same source-arrangement step and then:
 ```bash
-cd PURRFECT
 gradle assembleDebug
 ```
 
-### Option C: Cloud Build via GitHub Actions
-See [`GITHUB_BUILD_GUIDE.md`](GITHUB_BUILD_GUIDE.md) for the exact steps. The workflow installs Android SDK 34 and Gradle 8.7, builds the debug APK, and uploads it as the `PURRFECT-debug-apk` artifact.
+### Option C: GitHub Actions
+Open the **Build PURRFECT APK** workflow. It installs the Android SDK, arranges the sources, builds the debug APK, and uploads the `PURRFECT-debug-apk` artifact.
 
 ---
 
-## Installing & Applying PURRFECT on Your Phone
+## Installing & Using PURRFECT on Your Phone
 
-1. Transfer `app-debug.apk` to your Android device (API 24 / Android 7.0 or newer).
-2. Tap the APK to install (if prompted, allow **Install unknown apps** for your file manager).
-3. Open **PURRFECT** and tap **Enter the Cat Café** on the animated welcome screen.
-4. Tap **Apply Theme** to set your coordinated **Home Screen** and **Lock Screen** cat wallpapers.
-5. **Add Cat Widgets**: Long-press your home screen → **Widgets** → **PURRFECT** → drag the Clock & Date, Paw Deco, or Folder Card onto your screen.
-6. **Apply the Cat Icon Pack**:
-   - Install a launcher with icon pack support (e.g., **Lawnchair**, **Nova Launcher**, or **Smart Launcher**).
-   - Open the launcher's **Settings → Look & Feel / Icon Style → Icon Pack → PURRFECT**.
-   - On stock Samsung One UI, use **Theme Park** (Good Lock) to apply icons from PURRFECT.
-7. **Lock Screen Settings**: Inside PURRFECT, use the **Setup Guide** cards to jump directly to Android's Display and Lock Screen settings to match your lock-screen clock font and color to the pastel theme.
-8. **Restore Original Appearance**: Tap **Restore** at any time to clear the PURRFECT wallpapers back to system defaults, then remove widgets or switch your launcher icon pack back.
+1. Download `app-debug.apk` from the workflow artifact and install it on Android 7.0 or newer.
+2. Open **PURRFECT** and tap **Enter PURRFECT**.
+3. To use the custom home screen, open **Settings → Default home app → PURRFECT Cats**, or tap **Use Cat Launcher** inside PURRFECT.
+4. Tap a cat photo or illustrated wallpaper to apply it to Home, Lock, or both.
+5. Add native widgets by long-pressing your Home screen and choosing **Widgets → PURRFECT**.
+6. For icon-pack support in another launcher, open that launcher's icon style settings and select PURRFECT when available.
+7. Use **Restore Original** to clear PURRFECT wallpapers and follow the on-screen guidance to remove widgets or change icon packs.
+
+## Photo Credits
+
+The 60 bundled photos come from Unsplash and Openverse. Each Openverse photo includes its creator, source, and license in [`CAT_PHOTO_CREDITS.md`](CAT_PHOTO_CREDITS.md). The original 4 Unsplash photos are used under the [Unsplash License](https://unsplash.com/license).

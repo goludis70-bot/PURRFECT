@@ -11,6 +11,12 @@ object LauncherGuideHelper {
         safeStart(context, Intent(Settings.ACTION_HOME_SETTINGS))
     }
 
+    fun openLauncherSettings(context: Context) {
+        if (!tryStart(context, Intent(Settings.ACTION_HOME_SETTINGS))) {
+            safeStart(context, Intent(Settings.ACTION_SETTINGS))
+        }
+    }
+
     fun openDisplaySettings(context: Context) {
         safeStart(context, Intent(Settings.ACTION_DISPLAY_SETTINGS))
     }
@@ -20,15 +26,22 @@ object LauncherGuideHelper {
     }
 
     private fun safeStart(context: Context, intent: Intent) {
-        try {
-            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-            context.startActivity(intent)
-        } catch (_: Exception) {
+        if (!tryStart(context, intent)) {
             Toast.makeText(
                 context,
                 "Please open your device Settings app manually.",
                 Toast.LENGTH_SHORT
             ).show()
+        }
+    }
+
+    private fun tryStart(context: Context, intent: Intent): Boolean {
+        return try {
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            context.startActivity(intent)
+            true
+        } catch (_: Exception) {
+            false
         }
     }
 }

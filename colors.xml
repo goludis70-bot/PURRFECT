@@ -15,4 +15,5 @@
     <color name="purr_mint_accent">#CDE5D7</color>
     <color name="purr_lavender_tint">#EDE1F2</color>
     <color name="purr_shadow">#1A4E3830</color>
+    <color name="launcher_overlay">#D9FFF8F0</color>
 </resources>
