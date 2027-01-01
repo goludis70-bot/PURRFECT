@@ -41,7 +41,7 @@ jobs:
           cp CatLauncherActivity.kt CatLauncherAdapter.kt "$M/java/com/purrfect/theme/launcher/"
           cp activity_main.xml activity_welcome.xml activity_cat_launcher.xml dialog_apply_theme.xml dialog_icon_preview.xml item_icon_pack.xml item_setup_step.xml item_wallpaper.xml item_cat_launcher_app.xml widget_cat_clock.xml widget_cat_folder.xml widget_cat_paw_deco.xml "$M/res/layout/"
           cp cat_bounce.xml fade_slide_up.xml paw_twinkle.xml "$M/res/anim/"
-          cp appfilter.xml drawable.xml "$M/assets/"
+          cp appfilter.xml drawable.xml CAT_PHOTO_CREDITS.md "$M/assets/"
           cp widget_cat_clock_info.xml widget_cat_folder_info.xml widget_cat_paw_deco_info.xml "$M/res/xml/"
           cp colors.xml strings.xml themes.xml "$M/res/values/"
           cp bg_*.xml ic_cat_mascot_welcome.xml ic_launcher_background.xml ic_launcher_foreground.xml ic_paw_print.xml icon_*.xml wp_*.xml cat_photo_*.jpg "$M/res/drawable/"

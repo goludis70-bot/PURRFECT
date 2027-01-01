@@ -11,6 +11,7 @@ import androidx.recyclerview.widget.GridLayoutManager
 import com.purrfect.theme.R
 import com.purrfect.theme.data.CatLauncherApp
 import com.purrfect.theme.databinding.ActivityCatLauncherBinding
+import com.purrfect.theme.ui.MainActivity
 import java.util.concurrent.Executors
 
 class CatLauncherActivity : AppCompatActivity() {
@@ -40,17 +41,19 @@ class CatLauncherActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         adapter = CatLauncherAdapter { app -> openApp(app) }
-        binding.rvApps.layoutManager = GridLayoutManager(this, 3)
+        binding.rvApps.layoutManager = GridLayoutManager(this, 4)
         binding.rvApps.adapter = adapter
+        binding.rvApps.setHasFixedSize(true)
         binding.etSearch.doAfterTextChanged { query ->
-            val text = query?.toString().orEmpty().trim()
-            adapter.submitList(
-                if (text.isEmpty()) apps else apps.filter { app ->
-                    app.label.contains(text, ignoreCase = true) ||
-                        app.packageName.contains(text, ignoreCase = true)
-                }
-            )
+            submitApps(apps, query?.toString().orEmpty())
         }
+        binding.btnThemeStudio.setOnClickListener {
+            startActivity(Intent(this, MainActivity::class.java))
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
         loadApps()
     }
 
@@ -69,17 +72,27 @@ class CatLauncherActivity : AppCompatActivity() {
                     activityName = activityInfo.name,
                     iconRes = catIcons[
                         (activityInfo.packageName.hashCode() and Int.MAX_VALUE) % catIcons.size
-                    ]
+                    ],
+                    icon = info.loadIcon(packageManager)
                 )
             }.distinctBy { it.packageName }.sortedBy { it.label.lowercase() }
             runOnUiThread {
                 if (isDestroyed) return@runOnUiThread
                 apps = loadedApps
-                adapter.submitList(apps)
-                binding.tvAppCount.text = getString(R.string.cat_launcher_app_count, apps.size)
-                binding.tvEmpty.visibility = if (apps.isEmpty()) View.VISIBLE else View.GONE
+                submitApps(apps, binding.etSearch.text?.toString().orEmpty())
             }
         }
+    }
+
+    private fun submitApps(source: List<CatLauncherApp>, query: String) {
+        val text = query.trim()
+        val filtered = if (text.isEmpty()) source else source.filter { app ->
+            app.label.contains(text, ignoreCase = true) ||
+                app.packageName.contains(text, ignoreCase = true)
+        }
+        adapter.submitList(filtered)
+        binding.tvAppCount.text = getString(R.string.cat_launcher_app_count, filtered.size)
+        binding.tvEmpty.visibility = if (filtered.isEmpty()) View.VISIBLE else View.GONE
     }
 
     private fun openApp(app: CatLauncherApp) {
@@ -93,7 +106,7 @@ class CatLauncherActivity : AppCompatActivity() {
     }
 
     override fun onDestroy() {
-        executor.shutdown()
+        executor.shutdownNow()
         super.onDestroy()
     }
 }

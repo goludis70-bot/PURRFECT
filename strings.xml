@@ -8,8 +8,8 @@
     <string name="restore_original">Restore Original</string>
     <string name="preview_home">Home Screen</string>
     <string name="preview_lock">Lock Screen</string>
-    <string name="section_photo_wallpapers">Internet Cat Photos</string>
-    <string name="photo_wallpaper_note">Tap a kitten photo to apply it directly to your Home or Lock screen. Photos are bundled for offline use.</string>
+    <string name="section_photo_wallpapers">Funny Cat Photos (60)</string>
+    <string name="photo_wallpaper_note">Tap a cat photo to apply it to Home, Lock, or both. All 60 photos are bundled for offline use; creator and license credits are included with the project.</string>
     <string name="section_wallpapers">Illustrated Cat Wallpapers</string>
     <string name="section_icons">PURRFECT Cat Launcher &amp; Icons</string>
     <string name="use_cat_launcher">Use Cat Launcher</string>
@@ -28,7 +28,9 @@
     <string name="restore_success_toast">Wallpapers reset to system default.</string>
     <string name="cat_launcher_label">PURRFECT Cats</string>
     <string name="cat_launcher_title">PURRFECT Cats</string>
-    <string name="cat_launcher_subtitle">Every app gets a kitty version</string>
+    <string name="cat_launcher_subtitle">Your apps, with a little kitty flair</string>
+    <string name="cat_launcher_open_theme_studio">Open PURRFECT Theme Studio</string>
+    <string name="cat_launcher_all_apps">All apps</string>
     <string name="cat_launcher_search_hint">Search apps</string>
     <string name="cat_launcher_app_count">%1$d apps with kitty icons</string>
     <string name="cat_launcher_empty">No apps found</string>

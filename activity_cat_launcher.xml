@@ -6,7 +6,7 @@
     <ImageView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:src="@drawable/cat_photo_kitten_trio"
+        android:src="@drawable/cat_photo_funny_01"
         android:scaleType="centerCrop"
         android:contentDescription="@null" />
 
@@ -51,29 +51,83 @@
                     android:textColor="@color/purr_cocoa_muted"
                     android:textSize="13sp" />
             </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnThemeStudio"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/icon_settings"
+                android:background="@drawable/bg_launcher_icon_button"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:padding="12dp"
+                android:contentDescription="@string/cat_launcher_open_theme_studio" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_launcher_hero"
+            android:padding="20dp"
+            android:layout_marginTop="16dp">
+
+            <TextClock
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:format12Hour="hh:mm"
+                android:format24Hour="HH:mm"
+                android:textColor="@color/purr_cocoa"
+                android:textSize="44sp"
+                android:textStyle="bold" />
+
+            <TextClock
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:format12Hour="EEEE, MMM d"
+                android:format24Hour="EEEE, MMM d"
+                android:textColor="@color/purr_cocoa_muted"
+                android:textSize="15sp"
+                android:layout_marginTop="2dp" />
         </LinearLayout>
 
         <EditText
             android:id="@+id/etSearch"
             android:layout_width="match_parent"
-            android:layout_height="52dp"
-            android:layout_marginTop="18dp"
-            android:background="@drawable/bg_card_cream"
+            android:layout_height="54dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_launcher_search"
             android:hint="@string/cat_launcher_search_hint"
             android:inputType="text"
             android:imeOptions="actionSearch"
-            android:paddingHorizontal="16dp"
+            android:maxLines="1"
+            android:padding="16dp"
             android:textColor="@color/purr_cocoa"
             android:textColorHint="@color/purr_cocoa_muted"
             android:textSize="15sp" />
 
-        <TextView
-            android:id="@+id/tvAppCount"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:textColor="@color/purr_cocoa_muted"
-            android:textSize="13sp" />
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="14dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/cat_launcher_all_apps"
+                android:textColor="@color/purr_cocoa"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvAppCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/purr_cocoa_muted"
+                android:textSize="13sp" />
+        </LinearLayout>
 
         <FrameLayout
             android:layout_width="match_parent"
@@ -86,6 +140,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:clipToPadding="false"
+                android:paddingBottom="24dp"
                 android:scrollbars="none" />
 
             <TextView

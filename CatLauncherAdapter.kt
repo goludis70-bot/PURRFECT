@@ -27,7 +27,11 @@ class CatLauncherAdapter(
 
     override fun onBindViewHolder(holder: VH, position: Int) {
         val item = items[position]
-        holder.binding.ivAppIcon.setImageResource(item.iconRes)
+        if (item.icon != null) {
+            holder.binding.ivAppIcon.setImageDrawable(item.icon)
+        } else {
+            holder.binding.ivAppIcon.setImageResource(item.iconRes)
+        }
         holder.binding.tvAppLabel.text = item.label
         holder.binding.root.setOnClickListener { onClick(item) }
     }
