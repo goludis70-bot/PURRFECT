@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Cat-ear squircle silhouette -->
+    <path android:strokeColor="#E8B9C6" android:strokeWidth="2"
+        android:pathData="M14,21 L18,6 L30,15 L42,15 L54,6 L58,21 Q66,24 66,34 L66,52 Q66,66 52,66 L20,66 Q6,66 6,52 L6,34 Q6,24 14,21 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="72" android:endY="72">
+                <item android:color="#FDE7EC" android:offset="0.0" />
+                <item android:color="#FFF5EB" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Soft inner ears -->
+    <path android:fillColor="#FDE7EC" android:fillAlpha="0.85" android:pathData="M18,18 L20,10 L26,16 Z" />
+    <path android:fillColor="#FDE7EC" android:fillAlpha="0.85" android:pathData="M54,18 L52,10 L46,16 Z" />
+    <!-- Cute tiny blush accents -->
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.55" android:pathData="M16,52m-4,0a4,2.5 0,1 0,8 0a4,2.5 0,1 0,-8 0" />
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.55" android:pathData="M56,52m-4,0a4,2.5 0,1 0,8 0a4,2.5 0,1 0,-8 0" />
+    <!-- App Glyph -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#8D6756" android:strokeWidth="2.4"
+            android:pathData="M22,28 L50,28 Q54,28 54,32 L54,46 Q54,50 50,50 L32,50 L24,56 L24,50 L22,50 Q18,50 18,46 L18,32 Q18,28 22,28 Z" />
+        <path android:fillColor="#E499AB" android:pathData="M28,39m-2.2,0a2.2,2.2 0,1 0,4.4 0a2.2,2.2 0,1 0,-4.4 0" />
+        <path android:fillColor="#E499AB" android:pathData="M36,39m-2.2,0a2.2,2.2 0,1 0,4.4 0a2.2,2.2 0,1 0,-4.4 0" />
+        <path android:fillColor="#E499AB" android:pathData="M44,39m-2.2,0a2.2,2.2 0,1 0,4.4 0a2.2,2.2 0,1 0,-4.4 0" />
+</vector>

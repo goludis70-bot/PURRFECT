@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="110dp"
+    android:viewportWidth="140"
+    android:viewportHeight="110">
+    <!-- Left cat ear -->
+    <path android:fillColor="#F7C6D0" android:strokeColor="#E499AB" android:strokeWidth="2"
+        android:pathData="M24,34 L34,8 L52,26 Z" />
+    <path android:fillColor="#FFF8F0"
+        android:pathData="M31,29 L36,15 L45,25 Z" />
+    <!-- Right cat ear -->
+    <path android:fillColor="#F7C6D0" android:strokeColor="#E499AB" android:strokeWidth="2"
+        android:pathData="M116,34 L106,8 L88,26 Z" />
+    <path android:fillColor="#FFF8F0"
+        android:pathData="M109,29 L104,15 L95,25 Z" />
+    <!-- Rounded folder body -->
+    <path android:fillColor="#FFF8F0" android:strokeColor="#E499AB" android:strokeWidth="2.2"
+        android:pathData="M24,24 L116,24 Q132,24 132,40 L132,88 Q132,104 116,104 L24,104 Q8,104 8,88 L8,40 Q8,24 24,24 Z" />
+</vector>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core PURRFECT Palette -->
+    <color name="purr_cream">#FFF8F0</color>
+    <color name="purr_cream_deep">#F5E9DB</color>
+    <color name="purr_white">#FFFFFF</color>
+    <color name="purr_pink">#F7C6D0</color>
+    <color name="purr_pink_soft">#FDE7EC</color>
+    <color name="purr_rose">#E499AB</color>
+    <color name="purr_brown_soft">#A67C68</color>
+    <color name="purr_brown">#7E5A49</color>
+    <color name="purr_cocoa">#4E3830</color>
+    <color name="purr_cocoa_muted">#7D645B</color>
+    <color name="purr_border">#EAD7CB</color>
+    <color name="purr_mint_accent">#CDE5D7</color>
+    <color name="purr_lavender_tint">#EDE1F2</color>
+    <color name="purr_shadow">#1A4E3830</color>
+</resources>

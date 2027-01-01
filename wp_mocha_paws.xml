@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="720dp"
+    android:viewportWidth="360"
+    android:viewportHeight="720">
+    <path android:pathData="M0,0 L360,0 L360,720 L0,720 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="720">
+                <item android:color="#F6ECE1" android:offset="0.0" />
+                <item android:color="#ECD9C9" android:offset="0.6" />
+                <item android:color="#DFC4B1" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Diagonal paw trail -->
+    <path android:fillColor="#A67C68" android:fillAlpha="0.22"
+        android:pathData="M80,620c-8,0-13,5-13,10c0,5,5,8,10,7l3-1l3,1c5,1,10-2,10-7c0-5-5-10-13-10z M66,611m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M75,602m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M85,602m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M94,611m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0" />
+    <path android:fillColor="#A67C68" android:fillAlpha="0.20"
+        android:pathData="M165,515c-8,0-13,5-13,10c0,5,5,8,10,7l3-1l3,1c5,1,10-2,10-7c0-5-5-10-13-10z M151,506m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M160,497m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M170,497m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M179,506m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0" />
+    <path android:fillColor="#A67C68" android:fillAlpha="0.18"
+        android:pathData="M245,405c-8,0-13,5-13,10c0,5,5,8,10,7l3-1l3,1c5,1,10-2,10-7c0-5-5-10-13-10z M231,396m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M240,387m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M250,387m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M259,396m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0" />
+    <path android:fillColor="#A67C68" android:fillAlpha="0.15"
+        android:pathData="M295,280c-8,0-13,5-13,10c0,5,5,8,10,7l3-1l3,1c5,1,10-2,10-7c0-5-5-10-13-10z M281,271m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M290,262m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M300,262m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0 M309,271m-4,0a4,5 0,1 0,8 0a4,5 0,1 0,-8 0" />
+    <!-- Soft cream moon/halo -->
+    <path android:fillColor="#FFFBF5" android:fillAlpha="0.55"
+        android:pathData="M110,160m-72,0a72,72 0,1 0,144 0a72,72 0,1 0,-144 0" />
+</vector>

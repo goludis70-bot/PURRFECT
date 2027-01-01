@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PURRFECT</string>
+    <string name="brand_tagline">Coordinated kawaii cat aesthetics for your Android</string>
+    <string name="welcome_cta">Enter PURRFECT</string>
+    <string name="welcome_subtitle">Soft cream palettes, matching cat icons, cozy widgets &amp; serene wallpapers.</string>
+    <string name="apply_theme">Apply Theme</string>
+    <string name="restore_original">Restore Original</string>
+    <string name="preview_home">Home Screen</string>
+    <string name="preview_lock">Lock Screen</string>
+    <string name="section_wallpapers">Matching Wallpapers</string>
+    <string name="section_icons">Custom Cat Icon Pack (11 Apps)</string>
+    <string name="section_widgets">Cat Widgets &amp; Folders</string>
+    <string name="section_setup">Supported Android Setup Guide</string>
+    <string name="permission_note">PURRFECT only requests the Wallpaper permission to apply your chosen cat designs. No storage, contacts, or internet access is used.</string>
+    <string name="widget_clock_label">PURRFECT Cat Clock</string>
+    <string name="widget_clock_desc">Aesthetic kawaii clock and date widget with soft blush tones and paw prints</string>
+    <string name="widget_paw_label">PURRFECT Paw Deco</string>
+    <string name="widget_paw_desc">Cozy cat greeting card widget with paw-print accents</string>
+    <string name="widget_folder_label">PURRFECT Folder Card</string>
+    <string name="widget_folder_desc">Matching cat-ear folder card that opens your PURRFECT theme hub</string>
+    <string name="wallpaper_applied_toast">PURRFECT wallpaper applied!</string>
+    <string name="wallpaper_error_toast">Could not apply wallpaper on this device.</string>
+    <string name="restore_success_toast">Wallpapers reset to system default.</string>
+</resources>

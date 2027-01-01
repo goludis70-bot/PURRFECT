@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Purrfect" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purr_brown</item>
+        <item name="colorOnPrimary">@color/purr_white</item>
+        <item name="colorPrimaryContainer">@color/purr_pink_soft</item>
+        <item name="colorOnPrimaryContainer">@color/purr_cocoa</item>
+        <item name="colorSecondary">@color/purr_rose</item>
+        <item name="colorOnSecondary">@color/purr_white</item>
+        <item name="android:windowBackground">@color/purr_cream</item>
+        <item name="android:statusBarColor">@color/purr_cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/purr_cream</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.Purrfect.Welcome" parent="Theme.Purrfect">
+        <item name="android:windowBackground">@color/purr_pink_soft</item>
+        <item name="android:statusBarColor">@color/purr_pink_soft</item>
+    </style>
+</resources>

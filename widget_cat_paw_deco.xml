@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetPawRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/bg_widget_deco"
+    android:padding="12dp">
+
+    <ImageView
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:src="@drawable/ic_paw_print"
+        android:contentDescription="@null" />
+
+    <TextView
+        android:id="@+id/tvPawWidgetQuote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Have a purrfect day"
+        android:textColor="@color/purr_cocoa"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="6dp" />
+</LinearLayout>

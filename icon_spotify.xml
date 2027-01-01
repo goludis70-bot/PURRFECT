@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Cat-ear squircle silhouette -->
+    <path android:strokeColor="#C5D7CB" android:strokeWidth="2"
+        android:pathData="M14,21 L18,6 L30,15 L42,15 L54,6 L58,21 Q66,24 66,34 L66,52 Q66,66 52,66 L20,66 Q6,66 6,52 L6,34 Q6,24 14,21 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="72" android:endY="72">
+                <item android:color="#EEF6F0" android:offset="0.0" />
+                <item android:color="#FDEEE9" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Soft inner ears -->
+    <path android:fillColor="#FDE7EC" android:fillAlpha="0.85" android:pathData="M18,18 L20,10 L26,16 Z" />
+    <path android:fillColor="#FDE7EC" android:fillAlpha="0.85" android:pathData="M54,18 L52,10 L46,16 Z" />
+    <!-- Cute tiny blush accents -->
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.55" android:pathData="M16,52m-4,0a4,2.5 0,1 0,8 0a4,2.5 0,1 0,-8 0" />
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.55" android:pathData="M56,52m-4,0a4,2.5 0,1 0,8 0a4,2.5 0,1 0,-8 0" />
+    <!-- App Glyph -->
+    <path android:fillColor="#8CB49D" android:pathData="M36,39m-15,0a15,15 0,1 0,30 0a15,15 0,1 0,-30 0" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="2.8" android:strokeLineCap="round"
+            android:pathData="M27,34 Q36,30.5 45,34.5" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round"
+            android:pathData="M28.5,39.5 Q36,36.8 43.5,40" />
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="2.0" android:strokeLineCap="round"
+            android:pathData="M30,44.5 Q36,42.5 42,45" />
+</vector>

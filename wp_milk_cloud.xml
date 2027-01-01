@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="720dp"
+    android:viewportWidth="360"
+    android:viewportHeight="720">
+    <path android:pathData="M0,0 L360,0 L360,720 L0,720 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="720">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#FFF6F1" android:offset="0.5" />
+                <item android:color="#FCE4EA" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Fluffy bottom clouds -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.88"
+        android:pathData="M0,610 Q55,565 110,605 Q175,550 245,600 Q305,565 360,605 L360,720 L0,720 Z" />
+    <!-- Tiny sleeping cat silhouette resting on cloud -->
+    <path android:fillColor="#E9D6C8"
+        android:pathData="M150,592 C150,564 176,554 202,566 C220,574 226,592 220,602 L152,602 Z" />
+    <path android:fillColor="#E9D6C8" android:pathData="M154,572 L158,554 L172,566 Z" />
+    <path android:fillColor="#E9D6C8" android:pathData="M174,565 L182,551 L191,563 Z" />
+    <path android:fillColor="#F7C6D0" android:pathData="M159,569 L161,559 L168,566 Z" />
+    <path android:strokeColor="#8D6756" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M218,598 Q236,596 240,582" />
+    <!-- Gentle floating dots -->
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.6" android:pathData="M90,260m-4,0a4,4 0,1 0,8 0a4,4 0,1 0,-8 0" />
+    <path android:fillColor="#EAD7CB" android:fillAlpha="0.7" android:pathData="M280,320m-5,0a5,5 0,1 0,10 0a5,5 0,1 0,-10 0" />
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.5" android:pathData="M245,195m-3,0a3,3 0,1 0,6 0a3,3 0,1 0,-6 0" />
+</vector>

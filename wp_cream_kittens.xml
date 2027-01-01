@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="720dp"
+    android:viewportWidth="360"
+    android:viewportHeight="720">
+    <!-- Warm cream to blush gradient -->
+    <path android:pathData="M0,0 L360,0 L360,720 L0,720 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="720">
+                <item android:color="#FFFBF5" android:offset="0.0" />
+                <item android:color="#FDEEE7" android:offset="0.55" />
+                <item android:color="#F8D8DF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Soft pastel blobs -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.55"
+        android:pathData="M90,120m-110,0a110,110 0,1 0,220 0a110,110 0,1 0,-220 0" />
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.22"
+        android:pathData="M310,270m-95,0a95,95 0,1 0,190 0a95,95 0,1 0,-190 0" />
+    <!-- Floating paw prints -->
+    <path android:fillColor="#E499AB" android:fillAlpha="0.35"
+        android:pathData="M78,195c-6,0-10,4-10,8c0,4,4,6,8,5l2-1l2,1c4,1,8-1,8-5c0-4-4-8-10-8z M67,188m-3,0a3,3.5 0,1 0,6 0a3,3.5 0,1 0,-6 0 M74,181m-3,0a3,3.5 0,1 0,6 0a3,3.5 0,1 0,-6 0 M82,181m-3,0a3,3.5 0,1 0,6 0a3,3.5 0,1 0,-6 0 M89,188m-3,0a3,3.5 0,1 0,6 0a3,3.5 0,1 0,-6 0" />
+    <path android:fillColor="#C69D88" android:fillAlpha="0.28"
+        android:pathData="M282,360c-6,0-10,4-10,8c0,4,4,6,8,5l2-1l2,1c4,1,8-1,8-5c0-4-4-8-10-8z M271,353m-3,0a3,3.5 0,1 0,6 0a3,3.5 0,1 0,-6 0 M278,346m-3,0a3,3.5 0,1 0,6 0a3,3.5 0,1 0,-6 0 M286,346m-3,0a3,3.5 0,1 0,6 0a3,3.5 0,1 0,-6 0 M293,353m-3,0a3,3.5 0,1 0,6 0a3,3.5 0,1 0,-6 0" />
+    <!-- Cute peeking kitten at bottom -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#A67C68" android:strokeWidth="3"
+        android:pathData="M110,606 L118,546 L160,578 Z" />
+    <path android:fillColor="#F7C6D0" android:pathData="M122,598 L127,560 L150,580 Z" />
+    <path android:fillColor="#FFFFFF" android:strokeColor="#A67C68" android:strokeWidth="3"
+        android:pathData="M250,606 L242,546 L200,578 Z" />
+    <path android:fillColor="#F7C6D0" android:pathData="M238,598 L233,560 L210,580 Z" />
+    <path android:fillColor="#FFFFFF" android:strokeColor="#A67C68" android:strokeWidth="3"
+        android:pathData="M180,576 C242,576 276,618 276,678 L276,720 L84,720 L84,678 C84,618 118,576 180,576 Z" />
+    <!-- Blush cheeks & happy closed eyes -->
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.85"
+        android:pathData="M126,650m-14,0a14,8.5 0,1 0,28 0a14,8.5 0,1 0,-28 0" />
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.85"
+        android:pathData="M234,650m-14,0a14,8.5 0,1 0,28 0a14,8.5 0,1 0,-28 0" />
+    <path android:strokeColor="#4E3830" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M132,630 Q144,618 156,630" />
+    <path android:strokeColor="#4E3830" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M204,630 Q216,618 228,630" />
+    <path android:fillColor="#E499AB" android:pathData="M180,648 L173,640 L187,640 Z" />
+    <path android:strokeColor="#8D6756" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M168,656 Q174,664 180,656 Q186,664 192,656" />
+</vector>

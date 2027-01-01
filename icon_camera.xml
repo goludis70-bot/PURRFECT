@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Cat-ear squircle silhouette -->
+    <path android:strokeColor="#D8BFB2" android:strokeWidth="2"
+        android:pathData="M14,21 L18,6 L30,15 L42,15 L54,6 L58,21 Q66,24 66,34 L66,52 Q66,66 52,66 L20,66 Q6,66 6,52 L6,34 Q6,24 14,21 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="72" android:endY="72">
+                <item android:color="#F6ECE2" android:offset="0.0" />
+                <item android:color="#FDE7EC" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Soft inner ears -->
+    <path android:fillColor="#FDE7EC" android:fillAlpha="0.85" android:pathData="M18,18 L20,10 L26,16 Z" />
+    <path android:fillColor="#FDE7EC" android:fillAlpha="0.85" android:pathData="M54,18 L52,10 L46,16 Z" />
+    <!-- Cute tiny blush accents -->
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.55" android:pathData="M16,52m-4,0a4,2.5 0,1 0,8 0a4,2.5 0,1 0,-8 0" />
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.55" android:pathData="M56,52m-4,0a4,2.5 0,1 0,8 0a4,2.5 0,1 0,-8 0" />
+    <!-- App Glyph -->
+    <path android:fillColor="#8D6756"
+            android:pathData="M26,28 L30,24 L42,24 L46,28 L51,28 Q55,28 55,32 L55,48 Q55,52 51,52 L21,52 Q17,52 17,48 L17,32 Q17,28 21,28 Z" />
+        <path android:fillColor="#FFF8F0" android:pathData="M36,40m-7.5,0a7.5,7.5 0,1 0,15 0a7.5,7.5 0,1 0,-15 0" />
+        <path android:fillColor="#F7C6D0" android:pathData="M36,40m-4.2,0a4.2,4.2 0,1 0,8.4 0a4.2,4.2 0,1 0,-8.4 0" />
+        <path android:fillColor="#FFFFFF" android:pathData="M48,33m-1.8,0a1.8,1.8 0,1 0,3.6 0a1.8,1.8 0,1 0,-3.6 0" />
+</vector>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="180"
+    android:viewportHeight="180">
+    <!-- Soft circular halo -->
+    <path android:fillColor="#FFF8F0"
+        android:pathData="M90,14 C132,14 166,48 166,90 C166,132 132,166 90,166 C48,166 14,132 14,90 C14,48 48,14 90,14 Z" />
+    <!-- Left ear -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#8D6756" android:strokeWidth="3.5"
+        android:strokeLineJoin="round"
+        android:pathData="M48,74 L53,34 L82,58 Z" />
+    <path android:fillColor="#F7C6D0"
+        android:pathData="M56,68 L59,44 L76,60 Z" />
+    <!-- Right ear -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#8D6756" android:strokeWidth="3.5"
+        android:strokeLineJoin="round"
+        android:pathData="M132,74 L127,34 L98,58 Z" />
+    <path android:fillColor="#F7C6D0"
+        android:pathData="M124,68 L121,44 L104,60 Z" />
+    <!-- Cat head -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#8D6756" android:strokeWidth="3.5"
+        android:pathData="M90,54 C124,54 146,78 146,106 C146,133 122,150 90,150 C58,150 34,133 34,106 C34,78 56,54 90,54 Z" />
+    <!-- Cute forehead stripes -->
+    <path android:fillColor="#E9D6C8"
+        android:pathData="M86,58 L94,58 L92,70 L88,70 Z" />
+    <path android:fillColor="#E9D6C8"
+        android:pathData="M73,62 L79,60 L81,70 L76,71 Z" />
+    <path android:fillColor="#E9D6C8"
+        android:pathData="M107,62 L101,60 L99,70 L104,71 Z" />
+    <!-- Blush cheeks -->
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.85"
+        android:pathData="M58,112m-10,0a10,6.5 0,1 0,20 0a10,6.5 0,1 0,-20 0" />
+    <path android:fillColor="#F7C6D0" android:fillAlpha="0.85"
+        android:pathData="M122,112m-10,0a10,6.5 0,1 0,20 0a10,6.5 0,1 0,-20 0" />
+    <!-- Sweet eyes -->
+    <path android:fillColor="#4E3830"
+        android:pathData="M68,99m-5.5,0a5.5,6.5 0,1 0,11 0a5.5,6.5 0,1 0,-11 0" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M66.2,96.2m-2,0a2,2 0,1 0,4 0a2,2 0,1 0,-4 0" />
+    <path android:fillColor="#4E3830"
+        android:pathData="M112,99m-5.5,0a5.5,6.5 0,1 0,11 0a5.5,6.5 0,1 0,-11 0" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M110.2,96.2m-2,0a2,2 0,1 0,4 0a2,2 0,1 0,-4 0" />
+    <!-- Pink heart nose -->
+    <path android:fillColor="#E499AB"
+        android:pathData="M90,112 C86,108 83,106 86,104 C88,103 90,105 90,105 C90,105 92,103 94,104 C97,106 94,108 90,112 Z" />
+    <!-- Tiny smile -->
+    <path android:strokeColor="#8D6756" android:strokeWidth="2.8" android:strokeLineCap="round"
+        android:pathData="M81,115 Q85.5,121 90,115 Q94.5,121 99,115" />
+    <!-- Whiskers -->
+    <path android:strokeColor="#B99C8E" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:pathData="M24,102 L44,106 M22,112 L44,112 M26,122 L45,118" />
+    <path android:strokeColor="#B99C8E" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:pathData="M156,102 L136,106 M158,112 L136,112 M154,122 L135,118" />
+    <!-- Pastel ribbon bow on ear -->
+    <path android:fillColor="#E499AB"
+        android:pathData="M118,52 C112,46 106,50 112,56 C106,60 112,64 118,58 C124,64 130,60 124,56 C130,50 124,46 118,52 Z" />
+    <path android:fillColor="#FDE7EC"
+        android:pathData="M118,55m-3,0a3,3 0,1 0,6 0a3,3 0,1 0,-6 0" />
+</vector>
