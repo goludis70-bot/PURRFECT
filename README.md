@@ -10,16 +10,18 @@
    - Interactive home-screen & lock-screen preview mockup.
    - **Apply Theme** dialog for Home Wallpaper, Lock Wallpaper, or Both (`WallpaperManager`).
    - **Restore Original** flow using `WallpaperManager.clear(...)` plus clear guidance for reverting widgets/icons.
-3. **4 Matching Cat Vector Wallpapers + 2 Photo Wallpapers**
+3. **4 Matching Cat Vector Wallpapers + 4 Internet Photo Wallpapers**
    - **Cream Dream** (minimalist kittens, soft cream gradient, paw trail)
    - **Pastel Blush** (pastel pink gradient, whiskers & heart paws)
    - **Mocha Cozy** (warm soft brown & cream café cat vibe)
    - **Milk Cloud** (clean serene white/blush lock screen design)
-   - **Cloud Kitten** and **Kitten Trio** (bundled Unsplash photos, available offline)
-4. **Custom Cat Icon Pack (11 Popular Apps)**
+   - **Cloud Kitten**, **Kitten Trio**, **Bronze Kitten**, and **White & Gray Kitten** (bundled Unsplash photos, available offline)
+   - Tap a photo to apply it directly to Home, Lock, or both
+4. **Custom Cat Icon Pack (Common Apps)**
    - Consistent rounded-squircle kawaii cat-ear icon design for:
-     Phone, Messages, Camera, Gallery, Settings, Chrome, YouTube, Instagram, WhatsApp, Spotify, and Play Store.
-   - Includes `appfilter.xml` and `drawable.xml` in the APK assets for Nova Launcher, Lawnchair, Action Launcher, Apex, ADW, and Smart Launcher. Icon changes depend on launcher and app support.
+     Phone, Messages, Camera, Gallery, Settings, Chrome, YouTube, Instagram, WhatsApp, Spotify, Play Store, and additional common apps including Google, Gmail, Telegram, Clock, Calculator, Browser, Facebook, Maps, Contacts, Calendar, Reddit, LinkedIn, and TikTok.
+   - Includes `appfilter.xml` and `drawable.xml` in the APK assets for Nova Launcher, Lawnchair, Action Launcher, Apex, ADW, and Smart Launcher.
+   - **Enable Cat Icons** opens launcher settings with selection steps; icon changes depend on launcher and app support.
 5. **3 Native Home-Screen Widgets (`AppWidgetProvider`)**
    - **Purrfect Cat Clock & Date** (native `TextClock`, zero battery drain)
    - **Paw-Print Greeting Deco** (cozy decorative card with paw prints)
@@ -63,7 +65,7 @@ See [`GITHUB_BUILD_GUIDE.md`](GITHUB_BUILD_GUIDE.md) for the exact steps. The wo
 5. **Add Cat Widgets**: Long-press your home screen → **Widgets** → **PURRFECT** → drag the Clock & Date, Paw Deco, or Folder Card onto your screen.
 6. **Apply the Cat Icon Pack**:
    - Install a launcher with icon pack support (e.g., **Lawnchair**, **Nova Launcher**, or **Smart Launcher**).
-   - Open the launcher's **Settings → Look & Feel / Icon Style → Icon Pack → PURRFECT**.
+   - Tap **Enable Cat Icons** in PURRFECT, then open the launcher's **Settings → Look & Feel / Icon Style → Icon Pack → PURRFECT**.
    - On stock Samsung One UI, use **Theme Park** (Good Lock) to apply icons from PURRFECT.
 7. **Lock Screen Settings**: Inside PURRFECT, use the **Setup Guide** cards to jump directly to Android's Display and Lock Screen settings to match your lock-screen clock font and color to the pastel theme.
 8. **Restore Original Appearance**: Tap **Restore** at any time to clear the PURRFECT wallpapers back to system defaults, then remove widgets or switch your launcher icon pack back.
@@ -74,3 +76,5 @@ The bundled photo wallpapers are free to use under the Unsplash License:
 
 - **Cloud Kitten**: [White kitten by hang niu](https://unsplash.com/photos/white-kitten-Tn8DLxwuDMA).
 - **Kitten Trio**: [Three assorted-color kittens by The Lucky Neko](https://unsplash.com/photos/three-assorted-color-kittens-rplhB9mYF48).
+- **Bronze Kitten**: [Brown tabby kitten by Edgar](https://unsplash.com/photos/brown-tabby-kitten-sitting-on-floor-nKC772R_qog).
+- **White & Gray Kitten**: [White and gray kitten by Kote Puerto](https://unsplash.com/photos/so5nsYDOdxw).

@@ -8,9 +8,12 @@
     <string name="restore_original">Restore Original</string>
     <string name="preview_home">Home Screen</string>
     <string name="preview_lock">Lock Screen</string>
-    <string name="section_wallpapers">Cat Wallpapers</string>
+    <string name="section_photo_wallpapers">Internet Cat Photos</string>
+    <string name="photo_wallpaper_note">Tap a kitten photo to apply it directly to your Home or Lock screen. Photos are bundled for offline use.</string>
+    <string name="section_wallpapers">Illustrated Cat Wallpapers</string>
     <string name="section_icons">Custom Cat Icon Pack</string>
-    <string name="icon_pack_note">Tap an icon to preview it. Compatible launchers can apply PURRFECT to supported apps; Android does not allow every launcher to change every app.</string>
+    <string name="enable_cat_icons">Enable Cat Icons</string>
+    <string name="icon_pack_note">Tap Enable Cat Icons to open launcher settings, then choose PURRFECT. Supported apps get cat icons; Android does not allow every launcher to change every app.</string>
     <string name="section_widgets">Cat Widgets &amp; Folders</string>
     <string name="section_setup">Supported Android Setup Guide</string>
     <string name="permission_note">PURRFECT only requests the Wallpaper permission to apply your chosen cat designs. No storage, contacts, or internet access is used.</string>

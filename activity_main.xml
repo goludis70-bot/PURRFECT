@@ -241,6 +241,31 @@
             </LinearLayout>
         </LinearLayout>
 
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/section_photo_wallpapers"
+            android:textColor="@color/purr_cocoa"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/photo_wallpaper_note"
+            android:textColor="@color/purr_cocoa_muted"
+            android:textSize="12sp"
+            android:layout_marginTop="2dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvPhotoWallpapers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:clipToPadding="false"
+            android:overScrollMode="never" />
+
         <!-- Wallpapers Section -->
         <TextView
             android:layout_width="wrap_content"
@@ -276,6 +301,18 @@
             android:textColor="@color/purr_cocoa_muted"
             android:textSize="12sp"
             android:layout_marginTop="2dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEnableCatIcons"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/enable_cat_icons"
+            android:textColor="@color/purr_white"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            app:backgroundTint="@color/purr_brown"
+            app:cornerRadius="24dp" />
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/rvIcons"

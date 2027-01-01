@@ -38,9 +38,10 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun restoreSelectedPreviewState() {
-        selectedHomeWp = PurrfectCatalog.wallpapers.find { it.id == prefs.activeHomeWallpaperId }
+        val allWallpapers = PurrfectCatalog.photoWallpapers + PurrfectCatalog.wallpapers
+        selectedHomeWp = allWallpapers.find { it.id == prefs.activeHomeWallpaperId }
             ?: PurrfectCatalog.wallpapers.first()
-        selectedLockWp = PurrfectCatalog.wallpapers.find { it.id == prefs.activeLockWallpaperId }
+        selectedLockWp = allWallpapers.find { it.id == prefs.activeLockWallpaperId }
             ?: PurrfectCatalog.wallpapers[1]
         binding.ivPreviewHome.setImageResource(selectedHomeWp.drawableRes)
         binding.ivPreviewLock.setImageResource(selectedLockWp.drawableRes)
@@ -55,6 +56,12 @@ class MainActivity : AppCompatActivity() {
         binding.rvWallpapers.layoutManager =
             LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false)
         binding.rvWallpapers.adapter = WallpaperAdapter(PurrfectCatalog.wallpapers) { wp ->
+            showWallpaperTargetDialog(wp)
+        }
+
+        binding.rvPhotoWallpapers.layoutManager =
+            LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false)
+        binding.rvPhotoWallpapers.adapter = WallpaperAdapter(PurrfectCatalog.photoWallpapers) { wp ->
             showWallpaperTargetDialog(wp)
         }
 
@@ -77,44 +84,66 @@ class MainActivity : AppCompatActivity() {
         binding.btnRestoreOriginal.setOnClickListener {
             showRestoreConfirmationDialog()
         }
+
+        binding.btnEnableCatIcons.setOnClickListener {
+            showEnableCatIconsDialog()
+        }
     }
 
     private fun showWallpaperTargetDialog(wp: CatWallpaper) {
         val options = arrayOf(
-            "Preview on Home Screen",
-            "Preview on Lock Screen",
-            "Apply Now (Home & Lock)"
+            "Apply to Home Screen",
+            "Apply to Lock Screen",
+            "Apply to Home & Lock"
         )
         MaterialAlertDialogBuilder(this)
             .setTitle(wp.name)
             .setItems(options) { _, which ->
                 when (which) {
-                    0 -> {
-                        selectedHomeWp = wp
-                        prefs.activeHomeWallpaperId = wp.id
-                        binding.ivPreviewHome.setImageResource(wp.drawableRes)
-                    }
-                    1 -> {
-                        selectedLockWp = wp
-                        prefs.activeLockWallpaperId = wp.id
-                        binding.ivPreviewLock.setImageResource(wp.drawableRes)
-                    }
-                    2 -> {
-                        val ok = WallpaperHelper.applyWallpaper(this, wp.drawableRes, true, true)
-                        if (ok) {
-                            selectedHomeWp = wp
-                            selectedLockWp = wp
-                            prefs.activeHomeWallpaperId = wp.id
-                            prefs.activeLockWallpaperId = wp.id
-                            prefs.isThemeApplied = true
-                            restoreSelectedPreviewState()
-                            toast(getString(R.string.wallpaper_applied_toast))
-                        } else {
-                            toast(getString(R.string.wallpaper_error_toast))
-                        }
-                    }
+                    0 -> applyWallpaperAndUpdate(wp, applyHome = true, applyLock = false)
+                    1 -> applyWallpaperAndUpdate(wp, applyHome = false, applyLock = true)
+                    2 -> applyWallpaperAndUpdate(wp, applyHome = true, applyLock = true)
                 }
             }
+            .show()
+    }
+
+    private fun applyWallpaperAndUpdate(wp: CatWallpaper, applyHome: Boolean, applyLock: Boolean) {
+        val homeApplied = !applyHome ||
+            WallpaperHelper.applyWallpaper(this, wp.drawableRes, applyHome = true, applyLock = false)
+        val lockApplied = !applyLock ||
+            WallpaperHelper.applyWallpaper(this, wp.drawableRes, applyHome = false, applyLock = true)
+
+        if (applyHome && homeApplied) {
+            selectedHomeWp = wp
+            prefs.activeHomeWallpaperId = wp.id
+        }
+        if (applyLock && lockApplied) {
+            selectedLockWp = wp
+            prefs.activeLockWallpaperId = wp.id
+        }
+        if (homeApplied && lockApplied) {
+            prefs.isThemeApplied = true
+            toast(getString(R.string.wallpaper_applied_toast))
+        } else {
+            toast(getString(R.string.wallpaper_error_toast))
+        }
+        restoreSelectedPreviewState()
+    }
+
+    private fun showEnableCatIconsDialog() {
+        MaterialAlertDialogBuilder(this)
+            .setTitle("Enable cat icons")
+            .setMessage(
+                "1. Open your launcher's settings.\n" +
+                    "2. Find Icon Pack, Icon Style, or Themes.\n" +
+                    "3. Select PURRFECT.\n\n" +
+                    "Your launcher must support icon packs. Apps not included in the pack keep their original icons."
+            )
+            .setPositiveButton("Open Settings") { _, _ ->
+                LauncherGuideHelper.openIconPackSettings(this)
+            }
+            .setNegativeButton("Cancel", null)
             .show()
     }
 
