@@ -11,7 +11,7 @@ object LauncherGuideHelper {
         safeStart(context, Intent(Settings.ACTION_HOME_SETTINGS))
     }
 
-    fun openIconPackSettings(context: Context) {
+    fun openLauncherSettings(context: Context) {
         if (!tryStart(context, Intent(Settings.ACTION_HOME_SETTINGS))) {
             safeStart(context, Intent(Settings.ACTION_SETTINGS))
         }

@@ -11,9 +11,9 @@
     <string name="section_photo_wallpapers">Internet Cat Photos</string>
     <string name="photo_wallpaper_note">Tap a kitten photo to apply it directly to your Home or Lock screen. Photos are bundled for offline use.</string>
     <string name="section_wallpapers">Illustrated Cat Wallpapers</string>
-    <string name="section_icons">Custom Cat Icon Pack</string>
-    <string name="enable_cat_icons">Enable Cat Icons</string>
-    <string name="icon_pack_note">Tap Enable Cat Icons to open launcher settings, then choose PURRFECT. Supported apps get cat icons; Android does not allow every launcher to change every app.</string>
+    <string name="section_icons">PURRFECT Cat Launcher &amp; Icons</string>
+    <string name="use_cat_launcher">Use Cat Launcher</string>
+    <string name="icon_pack_note">Choose PURRFECT Cats as your default home app to show cat icons for installed apps. The icon pack also works with compatible launchers.</string>
     <string name="section_widgets">Cat Widgets &amp; Folders</string>
     <string name="section_setup">Supported Android Setup Guide</string>
     <string name="permission_note">PURRFECT only requests the Wallpaper permission to apply your chosen cat designs. No storage, contacts, or internet access is used.</string>
@@ -26,4 +26,11 @@
     <string name="wallpaper_applied_toast">PURRFECT wallpaper applied!</string>
     <string name="wallpaper_error_toast">Could not apply wallpaper on this device.</string>
     <string name="restore_success_toast">Wallpapers reset to system default.</string>
+    <string name="cat_launcher_label">PURRFECT Cats</string>
+    <string name="cat_launcher_title">PURRFECT Cats</string>
+    <string name="cat_launcher_subtitle">Every app gets a kitty version</string>
+    <string name="cat_launcher_search_hint">Search apps</string>
+    <string name="cat_launcher_app_count">%1$d apps with kitty icons</string>
+    <string name="cat_launcher_empty">No apps found</string>
+    <string name="cat_launcher_open_error">Could not open this app.</string>
 </resources>

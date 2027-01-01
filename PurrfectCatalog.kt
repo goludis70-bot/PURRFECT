@@ -88,9 +88,9 @@ object PurrfectCatalog {
     val setupSteps = listOf(
         SetupStep(
             number = 1,
-            title = "Apply Custom Icon Pack",
-            description = "Choose Nova, Lawnchair, or Smart Launcher and select PURRFECT under Icon Style. Supported apps will use the cat design.",
-            actionLabel = "Launchers",
+            title = "Use PURRFECT Cat Launcher",
+            description = "Open Default home app settings and choose PURRFECT Cats to show kitty icons for installed apps.",
+            actionLabel = "Choose",
             actionType = SetupActionType.HOME_SETTINGS
         ),
         SetupStep(

@@ -31,14 +31,15 @@ jobs:
           set -e
           M=app/src/main
           mkdir -p "$M/assets" "$M/res/layout" "$M/res/drawable" "$M/res/anim" "$M/res/xml" "$M/res/values" "$M/res/mipmap" "$M/res/mipmap-anydpi-v26"
-          mkdir -p "$M/java/com/purrfect/theme/ui" "$M/java/com/purrfect/theme/widget" "$M/java/com/purrfect/theme/data" "$M/java/com/purrfect/theme/utils"
+          mkdir -p "$M/java/com/purrfect/theme/ui" "$M/java/com/purrfect/theme/widget" "$M/java/com/purrfect/theme/data" "$M/java/com/purrfect/theme/utils" "$M/java/com/purrfect/theme/launcher"
           cp AndroidManifest.xml "$M/AndroidManifest.xml"
           cp PurrfectApplication.kt "$M/java/com/purrfect/theme/"
           cp MainActivity.kt WelcomeActivity.kt IconPackAdapter.kt SetupStepAdapter.kt WallpaperAdapter.kt "$M/java/com/purrfect/theme/ui/"
           cp CatClockWidgetProvider.kt CatFolderShortcutWidgetProvider.kt CatPawQuoteWidgetProvider.kt "$M/java/com/purrfect/theme/widget/"
-          cp PurrfectCatalog.kt ThemeModels.kt "$M/java/com/purrfect/theme/data/"
+          cp PurrfectCatalog.kt ThemeModels.kt CatLauncherApp.kt "$M/java/com/purrfect/theme/data/"
           cp LauncherGuideHelper.kt ThemePreferencesManager.kt WallpaperHelper.kt "$M/java/com/purrfect/theme/utils/"
-          cp activity_main.xml activity_welcome.xml dialog_apply_theme.xml dialog_icon_preview.xml item_icon_pack.xml item_setup_step.xml item_wallpaper.xml widget_cat_clock.xml widget_cat_folder.xml widget_cat_paw_deco.xml "$M/res/layout/"
+          cp CatLauncherActivity.kt CatLauncherAdapter.kt "$M/java/com/purrfect/theme/launcher/"
+          cp activity_main.xml activity_welcome.xml activity_cat_launcher.xml dialog_apply_theme.xml dialog_icon_preview.xml item_icon_pack.xml item_setup_step.xml item_wallpaper.xml item_cat_launcher_app.xml widget_cat_clock.xml widget_cat_folder.xml widget_cat_paw_deco.xml "$M/res/layout/"
           cp cat_bounce.xml fade_slide_up.xml paw_twinkle.xml "$M/res/anim/"
           cp appfilter.xml drawable.xml "$M/assets/"
           cp widget_cat_clock_info.xml widget_cat_folder_info.xml widget_cat_paw_deco_info.xml "$M/res/xml/"

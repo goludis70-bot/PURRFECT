@@ -85,8 +85,8 @@ class MainActivity : AppCompatActivity() {
             showRestoreConfirmationDialog()
         }
 
-        binding.btnEnableCatIcons.setOnClickListener {
-            showEnableCatIconsDialog()
+        binding.btnUseCatLauncher.setOnClickListener {
+            showCatLauncherDialog()
         }
     }
 
@@ -131,17 +131,17 @@ class MainActivity : AppCompatActivity() {
         restoreSelectedPreviewState()
     }
 
-    private fun showEnableCatIconsDialog() {
+    private fun showCatLauncherDialog() {
         MaterialAlertDialogBuilder(this)
-            .setTitle("Enable cat icons")
+            .setTitle("Use PURRFECT Cats")
             .setMessage(
-                "1. Open your launcher's settings.\n" +
-                    "2. Find Icon Pack, Icon Style, or Themes.\n" +
-                    "3. Select PURRFECT.\n\n" +
-                    "Your launcher must support icon packs. Apps not included in the pack keep their original icons."
+                "1. Open Default home app settings.\n" +
+                    "2. Choose PURRFECT Cats.\n" +
+                    "3. Return to your Home screen.\n\n" +
+                    "The cat launcher shows kitty icons for installed apps. You can switch back to ColorOS anytime."
             )
-            .setPositiveButton("Open Settings") { _, _ ->
-                LauncherGuideHelper.openIconPackSettings(this)
+            .setPositiveButton("Choose Launcher") { _, _ ->
+                LauncherGuideHelper.openLauncherSettings(this)
             }
             .setNegativeButton("Cancel", null)
             .show()
