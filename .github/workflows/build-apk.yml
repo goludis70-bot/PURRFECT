@@ -1,0 +1,63 @@
+name: Build PURRFECT APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK components
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-34" "build-tools;34.0.0" > /dev/null
+
+      # The repository stores sources flat at the root. This step copies them
+      # (without deleting anything) into the standard Gradle app module layout.
+      - name: Arrange sources into app module
+        run: |
+          set -e
+          M=app/src/main
+          mkdir -p "$M/res/layout" "$M/res/drawable" "$M/res/anim" "$M/res/xml" "$M/res/values" "$M/res/mipmap-anydpi-v26"
+          mkdir -p "$M/java/com/purrfect/theme/ui" "$M/java/com/purrfect/theme/widget" "$M/java/com/purrfect/theme/data" "$M/java/com/purrfect/theme/utils"
+          cp AndroidManifest.xml "$M/AndroidManifest.xml"
+          cp PurrfectApplication.kt "$M/java/com/purrfect/theme/"
+          cp MainActivity.kt WelcomeActivity.kt IconPackAdapter.kt SetupStepAdapter.kt WallpaperAdapter.kt "$M/java/com/purrfect/theme/ui/"
+          cp CatClockWidgetProvider.kt CatFolderShortcutWidgetProvider.kt CatPawQuoteWidgetProvider.kt "$M/java/com/purrfect/theme/widget/"
+          cp PurrfectCatalog.kt ThemeModels.kt "$M/java/com/purrfect/theme/data/"
+          cp LauncherGuideHelper.kt ThemePreferencesManager.kt WallpaperHelper.kt "$M/java/com/purrfect/theme/utils/"
+          cp activity_main.xml activity_welcome.xml dialog_apply_theme.xml dialog_icon_preview.xml item_icon_pack.xml item_setup_step.xml item_wallpaper.xml widget_cat_clock.xml widget_cat_folder.xml widget_cat_paw_deco.xml "$M/res/layout/"
+          cp cat_bounce.xml fade_slide_up.xml paw_twinkle.xml "$M/res/anim/"
+          cp appfilter.xml drawable.xml widget_cat_clock_info.xml widget_cat_folder_info.xml widget_cat_paw_deco_info.xml "$M/res/xml/"
+          cp colors.xml strings.xml themes.xml "$M/res/values/"
+          cp bg_*.xml ic_cat_mascot_welcome.xml ic_launcher_background.xml ic_launcher_foreground.xml ic_paw_print.xml icon_*.xml wp_*.xml "$M/res/drawable/"
+          cp ic_launcher.xml ic_launcher_round.xml "$M/res/mipmap-anydpi-v26/"
+          echo "Arranged files:"
+          find "$M" -type f | sort
+
+      - name: Set up Gradle 8.7
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Build debug APK
+        run: gradle assembleDebug --stacktrace
+
+      - name: Upload debug APK artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: PURRFECT-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
